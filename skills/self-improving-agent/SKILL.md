@@ -63,6 +63,24 @@ node skills/self-improving-agent/sia-tools.mjs show <proposalId>
 node skills/self-improving-agent/sia-tools.mjs apply <proposalId>
 ```
 
+## Tool Usage
+
+This skill ships with a CLI tool at `skills/self-improving-agent/sia-tools.mjs`:
+
+```bash
+# Propose a change (reads JSON from stdin)
+echo '{"file":"path/to/file","originalSnippet":"...","proposedSnippet":"...","reason":"...","risk":"low|medium|high"}' | node skills/self-improving-agent/sia-tools.mjs propose
+
+# List proposals
+node skills/self-improving-agent/sia-tools.mjs list
+
+# Show proposal details
+node skills/self-improving-agent/sia-tools.mjs show <proposalId>
+
+# Apply approved proposal (requires SELF_IMPROVING_AGENT_REPO + GITHUB_TOKEN)
+node skills/self-improving-agent/sia-tools.mjs apply <proposalId>
+```
+
 ## Hard rules
 
 - One file per proposal. Multi-file fixes → propose sequentially
