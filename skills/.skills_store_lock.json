@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "skills": {
+    "weather": {
+      "name": "Weather",
+      "zip_url": "https://api.skillhub.cn/api/v1/download?slug=weather",
+      "source": "community",
+      "version": "1.0.0",
+      "installedAt": "2026-06-03T12:04:14Z"
+    },
+    "agent-memory": {
+      "name": "Agent Memory",
+      "zip_url": "https://api.skillhub.cn/api/v1/download?slug=agent-memory",
+      "source": "community",
+      "version": "1.0.0",
+      "installedAt": "2026-06-03T12:08:06Z"
+    },
+    "skill-vetter-optimized": {
+      "name": "Skill Vetter Optimized",
+      "zip_url": "https://api.skillhub.cn/api/v1/download?slug=skill-vetter-optimized",
+      "source": "community",
+      "version": "2.0.0",
+      "installedAt": "2026-06-05T00:51:37Z"
+    }
+  }
+}
